@@ -1,0 +1,10 @@
+<head></head><h1 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255);"><span>Modelo de Dominio — Entidades</span></h1><h2 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255);"><span>1. Usuario</span></h2>
+Atributo | Descripción
+-- | --
+id | Identificador único del usuario.
+nombre | Nombre completo del usuario.
+correo | Correo electrónico del usuario.
+identificador | Identificador institucional o nombre de usuario.
+passwordHash | Hash de la contraseña del usuario.
+
+<p style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255);"><strong><span>Nota:</span></strong><span><span class="Apple-converted-space"> </span>este es el modelo conceptual inicial. Los tipos de datos, las claves primarias, las claves foráneas y las restricciones se definirán al diseñar el esquema de PostgreSQL. Las fechas de inicio y fin de la semana se incluyen directamente en<span class="Apple-converted-space"> </span></span><code><span>Tarea</span></code><span><span class="Apple-converted-space"> </span>para identificar el período de cada registro.</span></p>
